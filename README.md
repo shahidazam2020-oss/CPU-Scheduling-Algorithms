@@ -365,7 +365,7 @@ I enjoy building complete software systems—from networking and operating syste
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence` · `Machine Learning`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning`
 
 ---
 # 🤝 Connect With Me
