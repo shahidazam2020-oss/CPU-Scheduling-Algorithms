@@ -361,9 +361,10 @@ I enjoy building complete software systems—from networking and operating syste
 - 📬 **Contact:** shahidazam2020@gmail.com
 - <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
 
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
-
+---
 ### 🔬 Research Interests
+
+📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
 `Artificial Intelligence` · `Machine Learning` · `Deep Learning`  · `Healthcare AI` · `Predictive Modeling`  · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
 
