@@ -363,6 +363,9 @@ I enjoy building complete software systems—from networking and operating syste
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
+### 🔬 Research Interests
+
+
 ---
 # 🤝 Connect With Me
 
