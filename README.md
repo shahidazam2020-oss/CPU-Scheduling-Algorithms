@@ -426,3 +426,4 @@ Built for learning, experimentation, and practical understanding of CPU scheduli
 </p>
 
 <p align="center">
+  Made with ❤️ for learning, experimentation, and continuous improvement.
